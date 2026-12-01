@@ -1,0 +1,12 @@
+DESIGN_NAME: blake2s
+PDK: sky130A
+VERILOG_FILES:
+  - dir::../src/rtl/blake2s.v
+  - dir::../src/rtl/blake2s_core.v
+  - dir::../src/rtl/blake2s_m_select.v
+  - dir::../src/rtl/blake2s_G.v
+CLOCK_PORT: clk
+CLOCK_PERIOD: 25.9
+FP_CORE_UTIL: 20
+MAX_FANOUT_CONSTRAINT: 8
+PL_TARGET_DENSITY_PCT: 25

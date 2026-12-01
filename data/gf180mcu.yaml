@@ -1,0 +1,9 @@
+DESIGN_NAME: blake2s
+PDK: gf180mcuD
+VERILOG_FILES:
+  - dir::../src/rtl/blake2s.v
+  - dir::../src/rtl/blake2s_core.v
+  - dir::../src/rtl/blake2s_m_select.v
+  - dir::../src/rtl/blake2s_G.v
+CLOCK_PORT: clk
+CLOCK_PERIOD: 100 # ns (10 MHz)
