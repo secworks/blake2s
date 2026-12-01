@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-24.04
     env:
       REPO : blake2s
-      VLNV : secworks:crypto:blake2s:0
+      VLNV : secworks:crypto:blake2s
     steps:
       - name: Checkout repo
         uses: actions/checkout@v6
